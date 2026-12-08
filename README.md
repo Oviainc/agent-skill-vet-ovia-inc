@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 This repository carries the agent skill vetting checker, built by OVIA: a local, offline checker that vets a third-party agent skill before installation, reading the package statically, comparing the skill's own disclosure surface against its executable surface, and flagging the patterns that make a skill unsafe to install unreviewed. The checker never executes or installs the skill being vetted.
 
