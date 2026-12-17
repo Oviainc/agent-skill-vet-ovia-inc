@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier ámbito: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo ello gestionado de principio a fin.
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquiera, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo ello gestionado de principio a fin.
 
 Este repositorio contiene el verificador de evaluación de habilidades de agente, creado por OVIA: un verificador local y sin conexión que evalúa una habilidad de agente de terceros antes de su instalación, lee el paquete de forma estática, compara la superficie de divulgación propia de la habilidad con su superficie ejecutable y señala los patrones que hacen que una habilidad no sea segura para instalar sin revisión. El verificador nunca ejecuta ni instala la habilidad evaluada.
 
