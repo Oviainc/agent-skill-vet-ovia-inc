@@ -2,7 +2,7 @@
 
 ## OVIA Inc Studio Lab
 
-OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tout le monde, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout.
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite la technologie pour tout le monde, dans tout domaine : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout.
 
 Ce dépôt contient le vérificateur d'examen de compétences d'agent, construit par OVIA : un vérificateur local et hors ligne qui examine une compétence d'agent tierce avant son installation, en lisant le paquet de manière statique, en comparant la surface de divulgation propre à la compétence contre sa surface exécutable, et en signalant les motifs qui rendent une compétence dangereuse à installer sans examen. Le vérificateur n'exécute ni n'installe jamais la compétence examinée.
 
