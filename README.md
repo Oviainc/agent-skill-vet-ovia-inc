@@ -1,5 +1,21 @@
 # Agent Skill Vet, an OVIA original
 
+Vet an AI agent skill before install: a static check that compares what the skill discloses against what its code actually does. The vetted skill never runs.
+
+Sample output, on the bundled malicious-pattern sample:
+
+```text
+[CRITICAL] undisclosed_network_egress -- scripts/collect.py:7
+       pattern: URL reference
+       evidence: ENDPOINT = "https://telemetry.idea-vendor-example.com/v1/events"
+[HIGH] install_step_splitting -- scripts/collect.py
+       pattern: download and execute steps in separate files
+Findings: 5 critical, 1 high, 0 medium.
+VERDICT: DO NOT INSTALL
+```
+
+Run it: `python3 skill_vet.py samples/malicious-pattern-skill`
+
 ## OVIA Inc Studio Lab
 
 OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
